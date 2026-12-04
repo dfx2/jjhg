@@ -1,0 +1,4 @@
+# WXDenglu Plugin Configuration
+# Fill in your Android package name (must match Project Settings > Android > Package Name)
+# Example: com.yourcompany.yourgame
+com.yourcompany.yourgame
